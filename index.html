@@ -1,61 +1,63 @@
 <!doctype html>
-<html lang="pt-BR"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#430f21">
 <meta name="robots" content="noindex,nofollow">
-<title>Carol Teixeira · Unhas naturais em Amparo</title>
-<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="studio.css">
-</head><body>
-<header><a class="brand" href="#">Carol Teixeira</a><nav><a href="#cores">Cores</a><a href="#servicos">Serviços</a><a href="#studio">O studio</a></nav><a class="book" href="#agenda">Agendar</a></header>
+<title>Carol Teixeira — Unhas naturais em Amparo, SP</title>
+<link rel="preload" href="DM.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="studio.css?v=2">
+</head>
+<body>
+<header>
+<a class="mark" href="#inicio" aria-label="Carol Teixeira">CT</a>
+<nav><a href="#carta">Carta de esmaltes</a><a href="#studio">Studio</a><a href="#servicos">Serviços</a></nav>
+<a class="reserve" href="#agenda">Agendar horário</a>
+</header>
 <main>
-<section class="hero" id="cores">
-<div class="copy"><small>Nail designer　 /　 Amparo, SP</small>
-<h1>Unhas naturais.<br><i>Seu tom.</i></h1>
-<p>Escolha uma das produções da Carol para ver de perto e levar como inspiração ao seu atendimento.</p></div>
-<figure><img id="work" src="7.jpg" alt="Unhas em verde profundo"><figcaption id="count">01 / 06</figcaption></figure>
-<div class="choose"><div id="colors" role="group" aria-label="Escolha uma cor"></div>
-<div class="selection"><span id="tone" aria-live="polite">Verde profundo</span><a href="#agenda">Quero esse estilo</a></div></div>
+<section class="hero" id="inicio">
+<div id="campaign"><img src="8.jpg" alt="Unhas amendoadas em branco leitoso" fetchpriority="high"></div>
+<div class="intro"><small>Nail designer　 /　 Amparo, SP</small>
+<h1>Carol<br>Teixeira</h1>
+<p>Blindagem e esmaltação em gel<br>para unhas naturais.</p>
+<a class="action" href="#carta">Explorar as cores <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+</div>
+<div class="slider"><div class="info" aria-live="polite"><small id="counter"></small><span id="shade"></span></div>
+<button aria-label="Foto anterior" id="back"><svg viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+<button aria-label="Próxima foto" id="next"><svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div>
 </section>
-<section id="servicos"><img loading="lazy" src="10.jpg" alt="Interior do studio em Amparo">
-<div><small>Serviços</small><h2>O que combina <i>com você?</i></h2>
-<details open><summary>Blindagem</summary><p>Uma camada de reforço sobre as unhas naturais, mantendo o seu comprimento. Converse com a Carol sobre o acabamento e a manutenção.</p></details>
-<details><summary>Esmaltação em gel</summary><p>Para quem quer explorar cores e brilho nas unhas naturais. O esmalte em gel é aplicado em camadas e curado em cabine.</p></details></div></section>
-<section id="studio"><img loading="lazy" src="1.jpg" alt="Carol Teixeira"><div><small>Amparo, São Paulo</small><h2>Prazer, <i>Carol.</i></h2><p>Sou nail designer e trabalho com unhas naturais. Gosto de pensar em como cada detalhe, do formato à cor, pode combinar com a sua rotina.</p><a href="https://www.instagram.com/studiocarolaineteixeira/">@studiocarolaineteixeira</a></div></section>
-<section id="agenda"><div><small>Agendamento</small><h2>Seu próximo <i>horário.</i></h2><p>Escolha o serviço e revise a mensagem no WhatsApp. A Carol confirma valores e horários por lá.</p></div>
-<div class="order"><a class="preview" href="#cores"><img id="mini" src="7.jpg" alt=""><span id="chosen">Verde profundo</span><u>Trocar</u></a>
+<section class="block" id="carta">
+<small>Portfólio　 /　 Unhas naturais</small>
+<h2>Carta de esmaltes</h2>
+<div class="filters" role="group" aria-label="Filtrar estilos">
+<button aria-pressed="true">Todos</button><button aria-pressed="false">Delicados</button><button aria-pressed="false">Intensos</button><button aria-pressed="false">Com detalhes</button>
+</div>
+<div id="grid"></div>
+</section>
+<section id="studio">
+<div class="story"><small>O studio　 /　 Amparo</small>
+<h2>Por trás<br>do pincel</h2>
+<p>Sou a Carol. Trabalho com unhas naturais e gosto de começar pelo que você quer manter. O comprimento, o formato ou aquele tom que já virou sua assinatura?</p>
+<a href="https://www.instagram.com/studiocarolaineteixeira/">@studiocarolaineteixeira</a></div>
+<div class="portraits"><img loading="lazy" src="10.jpg" alt="Espaço de atendimento em Amparo"><img loading="lazy" src="1.jpg" alt="Carol Teixeira"></div>
+</section>
+<section id="servicos" class="block">
+<small>Serviços</small><h2>O que escolher?</h2>
+<div class="services">
+<article><small>01　 /　 Estrutura</small><h3>Blindagem</h3><p>Uma camada de reforço sobre a unha natural, mantendo o comprimento. Converse com a Carol sobre a manutenção.</p><a href="#agenda" data-service="blindagem">Quero blindagem</a></article>
+<article><small>02　 /　 Cor</small><h3>Esmaltação em gel</h3><p>O esmalte é aplicado em camadas e curado em cabine. Uma opção para quem busca cor e brilho nas unhas naturais.</p><a href="#agenda" data-service="esmaltação em gel">Quero esmaltação</a></article>
+</div></section>
+<section id="agenda" class="block"><div><small>Agendamento</small><h2>Seu horário<br>com a Carol</h2><p>Escolha o serviço e consulte valores e horários pelo WhatsApp. A Carol confirma a reserva por lá.</p></div>
+<div class="order"><div class="chosen"><img id="mini" alt="" hidden><div><small>Inspiração</small><strong id="selection">A decidir</strong></div><a href="#carta" id="change">Escolher</a></div>
 <fieldset><legend>Qual serviço você procura?</legend>
 <label><input type="radio" name="service" value="blindagem">Blindagem</label>
 <label><input type="radio" name="service" value="esmaltação em gel">Esmaltação em gel</label>
 <label><input type="radio" name="service" value="" checked>Quero uma orientação</label></fieldset>
-<a class="book" id="whats" href="https://wa.me/5519998099661">Consultar pelo WhatsApp</a></div></section>
-</main><footer>Prévia independente para Carol Teixeira · Jhonatan Zampieri</footer>
-<script>
-const looks=[
- [7,'Verde profundo','#183331','reel/Dg6D5NPqBmV'],
- [8,'Branco leitoso','#f5e7d9','reel/DgyP5kcK1qH'],
- [16,'Azul perolado','#829dc5','reel/DgD27ZjKC5G'],
- [13,'Azul intenso','#262491','reel/DgiwmvdS0LW'],
- [14,'Rosa translúcido','#e1b7b4','p/DggdtnjjNsM'],
- [11,'Menta com detalhe','#a8decf','reel/DgqmGziy9xu']
-];
-const el=id=>document.getElementById(id);
-let current=0;
-function update(){
- const [id,title,color,path]=looks[current];
- el('work').src=el('mini').src=id+'.jpg';
- el('work').alt='Unhas em '+title.toLowerCase();
- el('tone').textContent=el('chosen').textContent=title;
- el('count').textContent='0'+(current+1)+' / 06';
- [...el('colors').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===current));
- const service=document.querySelector('input:checked').value;
- const msg='Oi, Carol! '+(service?'Queria consultar valores e horários para '+service+'.':'Pode me ajudar a escolher entre blindagem e esmaltação em gel?')+' Gostei desta referência em '+title.toLowerCase()+': https://www.instagram.com/studiocarolaineteixeira/'+path+'/';
- el('whats').href='https://wa.me/5519998099661?text='+encodeURIComponent(msg);
-}
-looks.forEach(([,name,color],i)=>{
- const b=document.createElement('button');
- b.style.setProperty('--color',color);b.setAttribute('aria-label',name);
- b.onclick=()=>{current=i;update()};
- el('colors').append(b);
-});
-document.querySelector('fieldset').onchange=update;
-update();
-</script></body></html>
+<a class="action" id="whats" href="https://wa.me/5519998099661">Consultar pelo WhatsApp</a></div></section>
+</main>
+<footer>Prévia independente para Carol Teixeira · Jhonatan Zampieri <a href="#inicio">Voltar ao topo</a></footer>
+<dialog aria-labelledby="lookTitle"><button class="close" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+<img id="zoom" alt=""><div class="detail"><small id="finish"></small><h3 id="lookTitle"></h3><button class="action" id="use">Usar como referência</button></div></dialog>
+<script src="studio.js?v=2"></script>
+</body></html>
