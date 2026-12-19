@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Carol Teixeira · Unhas naturais em Amparo</title>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="studio.css">
+</head><body>
+<header><a class="brand" href="#">Carol Teixeira</a><nav><a href="#cores">Cores</a><a href="#servicos">Serviços</a><a href="#studio">O studio</a></nav><a class="book" href="#agenda">Agendar</a></header>
+<main>
+<section class="hero" id="cores">
+<div class="copy"><small>Nail designer　 /　 Amparo, SP</small>
+<h1>Unhas naturais.<br><i>Seu tom.</i></h1>
+<p>Escolha uma das produções da Carol para ver de perto e levar como inspiração ao seu atendimento.</p></div>
+<figure><img id="work" src="7.jpg" alt="Unhas em verde profundo"><figcaption id="count">01 / 06</figcaption></figure>
+<div class="choose"><div id="colors" role="group" aria-label="Escolha uma cor"></div>
+<div class="selection"><span id="tone" aria-live="polite">Verde profundo</span><a href="#agenda">Quero esse estilo</a></div></div>
+</section>
+<section id="servicos"><img loading="lazy" src="10.jpg" alt="Interior do studio em Amparo">
+<div><small>Serviços</small><h2>O que combina <i>com você?</i></h2>
+<details open><summary>Blindagem</summary><p>Uma camada de reforço sobre as unhas naturais, mantendo o seu comprimento. Converse com a Carol sobre o acabamento e a manutenção.</p></details>
+<details><summary>Esmaltação em gel</summary><p>Para quem quer explorar cores e brilho nas unhas naturais. O esmalte em gel é aplicado em camadas e curado em cabine.</p></details></div></section>
+<section id="studio"><img loading="lazy" src="1.jpg" alt="Carol Teixeira"><div><small>Amparo, São Paulo</small><h2>Prazer, <i>Carol.</i></h2><p>Sou nail designer e trabalho com unhas naturais. Gosto de pensar em como cada detalhe, do formato à cor, pode combinar com a sua rotina.</p><a href="https://www.instagram.com/studiocarolaineteixeira/">@studiocarolaineteixeira</a></div></section>
+<section id="agenda"><div><small>Agendamento</small><h2>Seu próximo <i>horário.</i></h2><p>Escolha o serviço e revise a mensagem no WhatsApp. A Carol confirma valores e horários por lá.</p></div>
+<div class="order"><a class="preview" href="#cores"><img id="mini" src="7.jpg" alt=""><span id="chosen">Verde profundo</span><u>Trocar</u></a>
+<fieldset><legend>Qual serviço você procura?</legend>
+<label><input type="radio" name="service" value="blindagem">Blindagem</label>
+<label><input type="radio" name="service" value="esmaltação em gel">Esmaltação em gel</label>
+<label><input type="radio" name="service" value="" checked>Quero uma orientação</label></fieldset>
+<a class="book" id="whats" href="https://wa.me/5519998099661">Consultar pelo WhatsApp</a></div></section>
+</main><footer>Prévia independente para Carol Teixeira · Jhonatan Zampieri</footer>
+<script>
+const looks=[
+ [7,'Verde profundo','#183331','reel/Dg6D5NPqBmV'],
+ [8,'Branco leitoso','#f5e7d9','reel/DgyP5kcK1qH'],
+ [16,'Azul perolado','#829dc5','reel/DgD27ZjKC5G'],
+ [13,'Azul intenso','#262491','reel/DgiwmvdS0LW'],
+ [14,'Rosa translúcido','#e1b7b4','p/DggdtnjjNsM'],
+ [11,'Menta com detalhe','#a8decf','reel/DgqmGziy9xu']
+];
+const el=id=>document.getElementById(id);
+let current=0;
+function update(){
+ const [id,title,color,path]=looks[current];
+ el('work').src=el('mini').src=id+'.jpg';
+ el('work').alt='Unhas em '+title.toLowerCase();
+ el('tone').textContent=el('chosen').textContent=title;
+ el('count').textContent='0'+(current+1)+' / 06';
+ [...el('colors').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===current));
+ const service=document.querySelector('input:checked').value;
+ const msg='Oi, Carol! '+(service?'Queria consultar valores e horários para '+service+'.':'Pode me ajudar a escolher entre blindagem e esmaltação em gel?')+' Gostei desta referência em '+title.toLowerCase()+': https://www.instagram.com/studiocarolaineteixeira/'+path+'/';
+ el('whats').href='https://wa.me/5519998099661?text='+encodeURIComponent(msg);
+}
+looks.forEach(([,name,color],i)=>{
+ const b=document.createElement('button');
+ b.style.setProperty('--color',color);b.setAttribute('aria-label',name);
+ b.onclick=()=>{current=i;update()};
+ el('colors').append(b);
+});
+document.querySelector('fieldset').onchange=update;
+update();
+</script></body></html>
