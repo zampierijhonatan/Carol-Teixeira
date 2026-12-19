@@ -113,3 +113,20 @@ footer{font-size:11px}
 }
 @media(max-width:350px){.intro .action{padding-inline:11px;gap:4px}}
 .portraits img:first-child{aspect-ratio:4/5;object-fit:cover}.portraits img+img{aspect-ratio:1;object-fit:cover}
+/* Keep the tips clear of the title on landscape screens. */
+@media(min-width:761px){
+ #campaign img{
+   width:min(63%,max(730px,107svh));
+   object-position:50% 60%;
+   -webkit-mask-image:linear-gradient(90deg,transparent,#000 24%);
+   mask-image:linear-gradient(90deg,transparent,#000 24%);
+ }
+ #campaign img:is([src$="16.jpg"],[src$="13.jpg"],[src$="7.jpg"]){
+   width:min(55%,max(610px,89svh));
+   object-position:50% 58%;
+   -webkit-mask-image:linear-gradient(90deg,transparent,#000 14%);
+   mask-image:linear-gradient(90deg,transparent,#000 14%);
+ }
+ #campaign img[src$="16.jpg"]{object-position:50% 82%}
+ .hero:after{background:linear-gradient(90deg,#430f21 0%,#430f21cc 29%,transparent 53%),linear-gradient(#22020c99,transparent 24%,transparent 72%,#240615aa)}
+}
